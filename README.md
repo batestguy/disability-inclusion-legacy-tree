@@ -153,7 +153,9 @@ The [6 November publication record](docs/PUBLICATION_2026-11-06.md) records the 
 
 Recorded application validation on 6 November includes preflight, lint, typecheck, 76 tests, four-language coverage and web/Studio builds. Live landing/mobile-network checks recorded zero axe violations across 13 tested states. [VALIDATION.md](docs/VALIDATION.md) gives dates, conditions and limitations. Human language review, remaining human accessibility checks and fresh performance evidence must be recorded honestly. Full offline reload support and proposed advanced conversational features are not claimed.
 
-No blanket open-source licence has been granted for application code or third-party photographs. The earlier adapted baobab artwork has a separate [CC BY-SA 4.0 notice](docs/TREE_ART.md). A public repository grants no additional photograph, logo, music or source-material reuse rights.
+The application code is MIT licensed — see [LICENSE](LICENSE). That grant does not
+extend to third-party photographs, logos or music; the exclusions are listed in
+[NOTICE.md](NOTICE.md). The earlier adapted baobab artwork has a separate [CC BY-SA 4.0 notice](docs/TREE_ART.md). A public repository grants no additional photograph, logo, music or source-material reuse rights.
 
 ## Creator and project records
 
