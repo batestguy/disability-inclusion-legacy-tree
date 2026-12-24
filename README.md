@@ -6,7 +6,7 @@ An independent appreciation project that makes documented disability-inclusion w
 
 **[Visit the website](https://mohammed-abba-isa-legacy.pages.dev/)** · **[Illustrated PDF guide](docs/PROJECT_GUIDE.pdf)** · **[Source repository](https://github.com/batestguy/disability-inclusion-legacy-tree)**
 
-**[Desktop video](https://github.com/batestguy/disability-inclusion-legacy-tree/releases/download/demo-2026-11-06/Hon-Mohammed-Abba-Isa-desktop.mp4)** · **[Mobile video](https://github.com/batestguy/disability-inclusion-legacy-tree/releases/download/demo-2026-11-06/Hon-Mohammed-Abba-Isa-mobile.mp4)**
+**[Desktop video](https://cdn.jsdelivr.net/gh/batestguy/batestguy@main/media/abba-isa-tribute-desktop.mp4)** · **[Mobile video](https://cdn.jsdelivr.net/gh/batestguy/batestguy@main/media/abba-isa-tribute-mobile.mp4)**
 
 ![The home page centres Isa's portrait in green and white rings, with orbiting links to Figures, Themes, Connections and Chat assistant.](docs/images/home.png)
 
